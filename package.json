@@ -1,0 +1,15 @@
+{
+  "name": "kontify-full",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "start:backend": "npm --prefix backend start",
+    "dev": "vite"    
+  },
+  "devDependencies": {
+    "vite": "^7.0.6",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}
+

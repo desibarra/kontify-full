@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "email": "usuario1@correo.com",
+      "password": "$2a$10$BoHFojsIjkMfvHeG/KynT.iXf9XCu4fDFzrAE0xHWnzQsVPIfTg/y",
+      "membership": "free"
+    },
+    {
+      "email": "usuario2@correo.com",
+      "password": "$2a$10$4lde7o6S6qmtFwiWSoRuseWx46g03Ts3dYSeSLrE4Qatrmv4o1Z0e",
+      "membership": "free"
+    }
+  ]
+}
